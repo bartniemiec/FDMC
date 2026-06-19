@@ -1,0 +1,18 @@
+Instrukcja otrzymania wykresów:
+
+Rysunek 1.1 - 1.2: test_modeli(85, 12.5)
+
+Rysunek 1.3 - 1.7 - test_modeli(skok, 12.5)
+
+Rysunki 1.8 - 1.11: FDMC_test(wartość zadana, zakłócenie czas trwania symulacji)
+
+Rysunki 2.1 - 2.22: test_modeli(skok, zaklocenie)
+
+Rysunki 2.24 - 2.31: test_poprawy_modelu_rozproszonego_5(skok)
+
+Rysunki 2.32 - 2.40: FDMC_test(wartość zadana, zakłócenie czas trwania symulacji)
+
+Rysunki 3.1-3.4 - FDMC_SL_test(wartość zadana, czas trwania symulacji)
+
+Uwagi:
+Wywołanie powyższych funkcji może wyświelać więcej przebiegów na jednym wykresie, niż przedstawione w sprawozdaniu (w trakcie pisania sprawozdania niepotrzebne wykresy zostały przez nas ukryte)
